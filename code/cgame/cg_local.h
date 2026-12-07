@@ -978,6 +978,18 @@ typedef struct {
 	int numArtifactsFound;
 //----(SA)	end
 
+	float missionStatsFadeAlpha;
+	int missionStatsTimeH;
+	int missionStatsTimeM;
+	int missionStatsTimeS;
+	int missionStatsObjectives;
+	int missionStatsObjectivesTotal;
+	int missionStatsSecrets;
+	int missionStatsSecretsTotal;
+	int missionStatsTreasure;
+	int missionStatsTreasureTotal;
+	int missionStatsAttempts;
+
 
 	// low ammo warning state
 	int lowAmmoWarning;             // 1 = low, 2 = empty
